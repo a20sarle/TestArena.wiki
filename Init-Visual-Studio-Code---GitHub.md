@@ -1,3 +1,4 @@
+# VSC + GitHub through downloading zip folder
 1. Go to GitHub.com > Your repository > Repositories > New <br>
   ![image](https://user-images.githubusercontent.com/81631818/184918646-af3acdea-74ea-46d0-8b1f-feaa4521a5bb.png)
 
