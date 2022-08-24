@@ -1,5 +1,3 @@
-# GitHub / Flavored Markdown
-
 ## drop down
 <details>
  <summary>Favicon</summary>
