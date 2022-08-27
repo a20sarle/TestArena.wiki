@@ -17,6 +17,12 @@ Title 1        | Title 2        | Title 3
 ---------------| -------------- | --------------
 `col 1, row 1` | `col 2, row 1` | `col 3, row 1`
 
+```
+Title 1        | Title 2        | Title 3
+---------------| -------------- | --------------
+`col 1, row 1` | `col 2, row 1` | `col 3, row 1`
+```
+
 ---
 
 ## Footnote
