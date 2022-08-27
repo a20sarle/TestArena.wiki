@@ -3,10 +3,16 @@
 <details>
  <summary>Dropdown</summary>
 
- ```
-  Inside the drop down one can continue use the markdown the same way as always
- ```
+ `Inside the drop down one can continue use the markdown the same way as always`
 </details>
+
+```
+<details>
+ <summary>Dropdown</summary>
+
+ `Inside the drop down one can continue use the markdown the same way as always`
+</details>
+```
 
 To make the dropdown start open just add the word "open" in the details' opening tag like so: `<details open>`. Find more information here: https://gist.github.com/citrusui/07978f14b11adada364ff901e27c7f61
 
